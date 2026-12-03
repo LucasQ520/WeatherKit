@@ -2,9 +2,9 @@
 
 WeatherKit adds editable weathering to existing Blender materials. It runs offline and uses Blender shader nodes and Geometry Nodes.
 
-![Wooden tabletop with and without WeatherKit](docs/images/worktop.jpg)
-
 ![WeatherKit on a painted steel toolbox](docs/images/toolbox.jpg)
+
+![Wooden tabletop with and without WeatherKit](docs/images/worktop.jpg)
 
 ## Install
 
