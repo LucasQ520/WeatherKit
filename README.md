@@ -23,7 +23,9 @@ Before → After in each pair. Select an image to view it full size.
 | Wooden tabletop | Painted metal |
 | --- | --- |
 | [![Wooden tabletop, before and after](docs/images/worktop.png)](docs/images/worktop.png) | [![Painted metal, before and after](docs/images/metal.png)](docs/images/metal.png) |
-| **Printed paper** | **Brick and plaster** |
+
+| Printed paper | Brick and plaster |
+| --- | --- |
 | [![Printed paper, before and after](docs/images/paper.png)](docs/images/paper.png) | [![Brick and plaster, before and after](docs/images/masonry.png)](docs/images/masonry.png) |
 
 ![Environment presets at Age 0.7](docs/images/environments.webp)
