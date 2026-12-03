@@ -56,6 +56,10 @@ Age 0.7. Same scene, camera and lighting.
 | --- | --- |
 | [![Light Everyday Wear](docs/images/environments/gentle.webp)](docs/images/environments/gentle.webp) | [![No Environment](docs/images/environments/neutral.webp)](docs/images/environments/neutral.webp) |
 
+### Blender workflow
+
+Before and After, followed by the Quick, Customize and Advanced controls.
+
 ![WeatherKit controls and a Cycles example](docs/images/workflow.gif)
 
 ## What it does
