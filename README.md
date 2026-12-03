@@ -58,7 +58,7 @@ Age 0.7. Same scene, camera and lighting.
 
 ### Blender workflow
 
-Before and After, followed by the Quick, Customize and Advanced controls.
+Before and After using Quick, Customize and Advanced controls.
 
 ![WeatherKit controls and a Cycles example](docs/images/workflow.gif)
 
