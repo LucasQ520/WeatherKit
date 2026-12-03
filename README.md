@@ -18,15 +18,13 @@ The **0.8.2 Public Beta** requires Blender 4.5 or later. Get **weatherkit-0.8.2.
 
 ## Examples
 
-These examples use WeatherKit 0.8.2. Each before-and-after pair uses the same camera and lighting.
+Before → After in each pair. Select an image to view it full size.
 
-![Weathered steel under fixed lighting](docs/images/metal.jpg)
-
-![Paper weathering with the printed artwork retained](docs/images/paper.jpg)
-
-![Brick and plaster with and without WeatherKit](docs/images/masonry.jpg)
-
-![Wooden tabletop with and without WeatherKit](docs/images/worktop.jpg)
+| Wooden tabletop | Painted metal |
+| --- | --- |
+| [![Wooden tabletop, before and after](docs/images/worktop.png)](docs/images/worktop.png) | [![Painted metal, before and after](docs/images/metal.png)](docs/images/metal.png) |
+| **Printed paper** | **Brick and plaster** |
+| [![Printed paper, before and after](docs/images/paper.png)](docs/images/paper.png) | [![Brick and plaster, before and after](docs/images/masonry.png)](docs/images/masonry.png) |
 
 ![Environment presets at Age 0.7](docs/images/environments.webp)
 
