@@ -26,9 +26,9 @@ These examples use WeatherKit 0.8.2. Each before-and-after pair uses the same ca
 
 ![Brick and plaster with and without WeatherKit](docs/images/masonry.jpg)
 
-![Environment presets at Age 0.7](docs/images/environments.webp)
-
 ![Wooden tabletop with and without WeatherKit](docs/images/worktop.jpg)
+
+![Environment presets at Age 0.7](docs/images/environments.webp)
 
 ![WeatherKit controls and a Cycles example](docs/images/workflow.gif)
 
