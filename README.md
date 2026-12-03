@@ -4,8 +4,6 @@ WeatherKit adds editable weathering to existing Blender materials. It runs offli
 
 ![WeatherKit on a painted steel toolbox](docs/images/toolbox.jpg)
 
-![Wooden tabletop with and without WeatherKit](docs/images/worktop.jpg)
-
 ## Install
 
 The **0.8.2 Public Beta** requires Blender 4.5 or later. Get **weatherkit-0.8.2.zip** from [GitHub Releases](https://github.com/LucasQ520/WeatherKit/releases). In Blender, choose **Edit → Preferences → Get Extensions → Install from Disk** and select the ZIP.
@@ -29,6 +27,8 @@ These examples use WeatherKit 0.8.2. Each before-and-after pair uses the same ca
 ![Brick and plaster with and without WeatherKit](docs/images/masonry.jpg)
 
 ![Environment presets at Age 0.7](docs/images/environments.webp)
+
+![Wooden tabletop with and without WeatherKit](docs/images/worktop.jpg)
 
 ![WeatherKit controls and a Cycles example](docs/images/workflow.gif)
 
