@@ -28,7 +28,33 @@ Before → After in each pair. Select an image to view it full size.
 | --- | --- |
 | [![Printed paper, before and after](docs/images/paper.png)](docs/images/paper.png) | [![Brick and plaster, before and after](docs/images/masonry.png)](docs/images/masonry.png) |
 
-![Environment presets at Age 0.7](docs/images/environments.webp)
+### Environment presets
+
+Age 0.7. Same scene, camera and lighting.
+
+| General Exposure | Abandoned Interior |
+| --- | --- |
+| [![General Exposure](docs/images/environments/everyday.webp)](docs/images/environments/everyday.webp) | [![Abandoned Interior](docs/images/environments/interior.webp)](docs/images/environments/interior.webp) |
+
+| Rainy City | Abandoned Factory |
+| --- | --- |
+| [![Rainy City](docs/images/environments/rain.webp)](docs/images/environments/rain.webp) | [![Abandoned Factory](docs/images/environments/factory.webp)](docs/images/environments/factory.webp) |
+
+| Ancient Village | Old Commercial Kitchen |
+| --- | --- |
+| [![Ancient Village](docs/images/environments/village.webp)](docs/images/environments/village.webp) | [![Old Commercial Kitchen](docs/images/environments/kitchen.webp)](docs/images/environments/kitchen.webp) |
+
+| Coastal Town | Desert Environment |
+| --- | --- |
+| [![Coastal Town](docs/images/environments/coast.webp)](docs/images/environments/coast.webp) | [![Desert Environment](docs/images/environments/desert.webp)](docs/images/environments/desert.webp) |
+
+| Horror Environment | Humid Tropical |
+| --- | --- |
+| [![Horror Environment](docs/images/environments/horror.webp)](docs/images/environments/horror.webp) | [![Humid Tropical](docs/images/environments/tropical.webp)](docs/images/environments/tropical.webp) |
+
+| Light Everyday Wear | No Environment |
+| --- | --- |
+| [![Light Everyday Wear](docs/images/environments/gentle.webp)](docs/images/environments/gentle.webp) | [![No Environment](docs/images/environments/neutral.webp)](docs/images/environments/neutral.webp) |
 
 ![WeatherKit controls and a Cycles example](docs/images/workflow.gif)
 
